@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="UTF-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Мой день • ADMIZ Life</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <div class="wrap bar">
+      <strong><i data-icon="flower-2"></i>ADMIZ <em>Life</em></strong>
+      <nav>
+        <button data-a="home" class="active">Мой день</button
+        ><button data-a="news">Новости</button
+        ><button data-a="fun">Развлечения</button>
+      </nav>
+      <button data-a="profile" id="account"></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="line heading">
+      <h1 id="greet"></h1>
+      <button data-a="today" id="day"></button>
+    </div>
+    <div class="grid">
+      <section id="calendar"></section>
+      <section id="habits"></section>
+      <section id="quote">
+        <div class="line">
+          <b><i data-icon="sun"></i> Установка дня</b>
+        </div>
+        <h2 id="phrase"></h2>
+        <small>Для развлечения</small>
+      </section>
+      <section id="news">
+        <div class="line">
+          <h2>Новости для вас</h2>
+          <div class="row">
+            <button data-a="reload" title="Обновить ленту">
+              <i data-icon="refresh-cw"></i></button
+            ><button data-a="tune" class="soft">
+              <i data-icon="sliders-horizontal"></i> Подборка
+            </button>
+          </div>
+        </div>
+        <div id="feed" aria-live="polite"></div>
+      </section>
+      <section id="fun"></section>
+    </div>
+  </main>
+  <dialog>
+    <div class="line">
+      <h2 id="caption"></h2>
+      <button data-a="close" title="Закрыть"><i data-icon="x"></i></button>
+    </div>
+    <div id="body"></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</html>

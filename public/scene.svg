@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" viewBox="0 0 400 210" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8eaca"/><stop offset="1" stop-color="#ffc783"/></linearGradient>
+<path id="pine" d="M0 0l-4 14 2-1-5 12 3-2-6 13 9-2v7h2v-7l9 2-6-13 3 2-5-12 2 1z"/>
+<g id="wood"><use href="#pine"/><use href="#pine" transform="translate(11 -18) scale(1.6)"/><use href="#pine" x="22" y="-3"/><use href="#pine" x="33" y="6"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h400v210H0z"/><circle fill="#fffcdf" cx="288" cy="68" r="44"/>
+<path fill="none" stroke="#7b7856" stroke-width="1.6" d="M165 43q6-1 10 4 1-6 8-7m8-15q5 0 8 3 2-5 8-6m-65 41q5 0 7 3 2-5 7-5"/>
+<path fill="#d9be86" d="M0 70Q48 48 144 99T320 88L400 46v164H0"/>
+<path fill="#b0ad77" d="M0 58C70 80 112 137 233 115S340 58 400 74V210H0"/>
+<path fill="#799375" d="M0 81Q79 94 137 128T400 89V210H0"/>
+<path fill="#416f5a" d="M0 116C102 118 140 196 264 145S357 114 400 102V210H0"/>
+<g fill="#416f5a"><use href="#wood" x="14" y="90"/><use href="#wood" x="340" y="91"/><use href="#wood" x="371" y="77"/></g>
+<path fill="#214d41" d="M0 142Q99 176 195 181T400 129V210H0"/>
+<g fill="#214d41"><use href="#wood" transform="translate(2 89) scale(2)"/><use href="#wood" x="67" y="137"/><use href="#wood" transform="translate(345 88) scale(2)"/></g>
+<path fill="#efcf91" d="M224 159Q145 170 218 181T157 210H95Q244 194 198 184T224 159"/>
+</svg>

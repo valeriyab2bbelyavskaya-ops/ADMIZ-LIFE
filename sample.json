@@ -1,0 +1,67 @@
+{
+  "science": {
+    "rows": [
+      {
+        "title": "Эскизное проектирование российского «Спектра-РГН» завершат",
+        "url": "https://lenta.ru/news/2026/12/21/eskiznoe-proektirovanie-rossiyskogo-spektra-rgn-zavershat/",
+        "topic": "science",
+        "date": 1797872520
+      }
+    ],
+    "updated": 1797876686,
+    "retry": 1797877286,
+    "failed": false
+  },
+  "economics": {
+    "rows": [
+      {
+        "title": "Названы богатейшие семьи в мире",
+        "url": "https://lenta.ru/news/2026/12/21/rich/",
+        "topic": "economics",
+        "date": 1797876293
+      }
+    ],
+    "updated": 1797876686,
+    "retry": 1797877286,
+    "failed": false
+  },
+  "sport": {
+    "rows": [
+      {
+        "title": "Батраков сравнялся по трансферной стоимости с Сафоновым",
+        "url": "https://lenta.ru/news/2026/12/21/batrakov-sravnyalsya-po-transfernoy-stoimosti-s-safonovym/",
+        "topic": "sport",
+        "date": 1797865500
+      }
+    ],
+    "updated": 1797876685,
+    "retry": 1797877285,
+    "failed": false
+  },
+  "culture": {
+    "rows": [
+      {
+        "title": "Дочь довела Анджелину Джоли до слез своим увлечением",
+        "url": "https://lenta.ru/news/2026/12/21/doch-dovela-andzhelinu-dzholi-do-slez-svoim-uvlecheniem/",
+        "topic": "culture",
+        "date": 1797874200
+      }
+    ],
+    "updated": 1797876686,
+    "retry": 1797877286,
+    "failed": false
+  },
+  "travel": {
+    "rows": [
+      {
+        "title": "Ситуацию с шенгенскими визами для россиян описали фразой «закручивают гайки»",
+        "url": "https://lenta.ru/news/2026/12/21/situatsiyu-s-shengenskimi-vizami-dlya-rossiyan-opisali-frazoy-zakruchivayut-gayki/",
+        "topic": "travel",
+        "date": 1797875760
+      }
+    ],
+    "updated": 1797876686,
+    "retry": 1797877286,
+    "failed": false
+  }
+}
